@@ -301,10 +301,10 @@ A música é a habilidade de organizar o som para produzir qualquer combinação
 - Um cliente nativo do YouTube Music para Android, com Spotify para sua biblioteca, playlists e recomendações.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/melo.aarushsagar.com/)
 
-### 🌟 [**Orpheon**](https://github.com/kota-zo/Orpheon)
+### 🌟 [**Revera**](https://revera.caruno.wtf/carunodev/Revera)
 
-- Client de código aberto para o Spotify e Deezer no Android e na Android TV - antes conhecido como MySpoti.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
+- Client de código aberto para o Spotify no Android e na Android TV - antes conhecido como MySpoti.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/revera.caruno.wtf/)
 
 ### 🌟 [**ArchiveTune**](https://archivetune.miuka.moe/)
 
